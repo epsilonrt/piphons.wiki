@@ -3,13 +3,13 @@ The compilation requires a compiler [g ++](https://gcc.gnu.org) managing [C++14]
 The dependencies are as follows:
 
 * libpiduino-dev which provides [libpiduino](https://github.com/epsilonrt/piduino) for access to the GPIO
-* libttspico0-dev which provides [Pico TTS](https://developer.android.com/reference/android/speech/tts/TextToSpeech) which is the engine of speech synthesis retained by android.
+* libttspico-dev which provides [Pico TTS](https://developer.android.com/reference/android/speech/tts/TextToSpeech) which is the engine of speech synthesis retained by android.
 * libasound2-dev which provides [alsa](https://www.alsa-project.org/main/index.php/Main_Page) to access the sound output.  
 
 To build from sources you must do the following:
 
     sudo apt update
-    sudo apt install libpiduino-dev libttspico0-dev libasound2-dev pkg-config cmake
+    sudo apt install libpiduino-dev libttspico-dev libasound2-dev pkg-config cmake
     git clone https://github.com/epsilonrt/libpiphons.git
     cd libpiphons
     mkdir cmake-build-Release
