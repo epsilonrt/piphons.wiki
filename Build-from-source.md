@@ -10,8 +10,8 @@ To build from sources you must do the following:
 
     sudo apt update
     sudo apt install libpiduino-dev libttspico-dev libasound2-dev pkg-config cmake
-    git clone https://github.com/epsilonrt/libpiphons.git
-    cd libpiphons
+    git clone https://github.com/epsilonrt/piphons.git
+    cd piphons
     mkdir cmake-build-Release
     cd cmake-build-Release
     cmake ..
