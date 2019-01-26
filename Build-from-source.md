@@ -47,6 +47,6 @@ To generate documentation in HTML format, you must install the pre-requisites:
 then built the doc:
 
      cd cmake-build-Release
-     cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release  -DPIDUINO_WITH_DOXYGEN_DOC=1 ..
-     make doc
+     cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release  -DPIPHONS_WITH_DOXYGEN_DOC=1 ..
+     fakeroot make package
 
